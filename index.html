@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>С Новым Годом!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Глобальные переключатели -->
+    <input type="checkbox" id="svet" class="skryt" checked>
+    <input type="checkbox" id="fon" class="skryt">
+    <input type="checkbox" id="sneg" class="skryt" checked>
+    <input type="checkbox" id="tema" class="skryt">
+    <input type="checkbox" id="dekor" class="skryt" checked>
+    <input type="checkbox" id="elka" class="skryt">
+    <input type="checkbox" id="shar" class="skryt">
+
+    <!-- Переключатели 3 задач чек-листа (вынесены наверх для работы фейерверка на чистом CSS) -->
+    <input type="checkbox" id="task1" class="skryt">
+    <input type="checkbox" id="task2" class="skryt">
+    <input type="checkbox" id="task3" class="skryt">
+
+    <div class="stranica">
+        <!-- Гирлянда -->
+        <div class="shapka">
+            <div class="lamp blue"></div>
+            <div class="lamp gold"></div>
+            <div class="lamp blue"></div>
+            <div class="lamp gold"></div>
+            <div class="lamp blue"></div>
+            <div class="lamp gold"></div>
+            <div class="lamp blue"></div>
+            <div class="lamp gold"></div>
+        </div>
+
+        <!-- Снегопад -->
+        <div class="sneg">
+            <span class="s1"></span>
+            <span class="s2"></span>
+            <span class="s3"></span>
+            <span class="s4"></span>
+            <span class="s5"></span>
+            <span class="s6"></span>
+            <span class="s7"></span>
+            <span class="s8"></span>
+        </div>
+
+        <!-- Декор по краям -->
+        <div class="dekor-box">
+            <img src="c687553e40e975217e7f1b3f6626c0c0.png" alt="" class="dekor-left">
+            <img src="c687553e40e975217e7f1b3f6626c0c0.png" alt="" class="dekor-right">
+        </div>
+
+        <!-- Летающий Санта -->
+        <div class="santa">
+            <img src="https://otkritkis.com/wp-content/uploads/2022/07/hznyb.gif" alt="Санта">
+        </div>
+
+        <!-- Фейерверк (запускается, когда выполнены все 3 задачи) -->
+        <div class="fireworks-layer">
+            <div class="fw fw1"></div>
+            <div class="fw fw2"></div>
+            <div class="fw fw3"></div>
+            <div class="fw fw4"></div>
+            <div class="fw fw5"></div>
+        </div>
+
+        <!-- Основной контент -->
+        <div class="osnova">
+            <h1>С Новым Годом!</h1>
+            <p class="podzag">До главной ночи года осталось</p>
+
+            <!-- Панель управления -->
+            <div class="pult">
+                <label for="svet" class="knopka">Гирлянда</label>
+                <label for="fon" class="knopka">Оттенок фона</label>
+                <label for="sneg" class="knopka">Снегопад</label>
+                <label for="tema" class="knopka">Красный стиль</label>
+                <label for="dekor" class="knopka">Декор и Санта</label>
+            </div>
+
+            <!-- Таймер -->
+            <div class="timer" id="timer"></div>
+
+            <!-- Интерактивная зона: CSS-ёлка с шариками и Шар предсказаний -->
+            <h2>Волшебство праздника</h2>
+            <div class="interaktiv-zona">
+                <label for="elka" class="elka-card">
+                    <div class="css-tree">
+                        <div class="tree-star">★</div>
+                        <div class="tree-tier t1"></div>
+                        <div class="tree-tier t2"></div>
+                        <div class="tree-tier t3"></div>
+                        <div class="tree-trunk"></div>
+                        <!-- Шарики на ёлке -->
+                        <span class="ornament o1"></span>
+                        <span class="ornament o2"></span>
+                        <span class="ornament o3"></span>
+                        <span class="ornament o4"></span>
+                        <span class="ornament o5"></span>
+                        <span class="ornament o6"></span>
+                    </div>
+                    <span class="elka-podpis">Зажечь шарики на ёлке</span>
+                </label>
+
+                <label for="shar" class="shar-card">
+                    <span class="shar-title">ЖМИ!<br><small>Шар предсказаний</small></span>
+                    <span class="shar-text">В новом году тебя ждёт удача, яркие события и исполнение заветной мечты!</span>
+                </label>
+            </div>
+
+            <!-- Подарки -->
+            <h2>Нажми на подарок</h2>
+            <div class="podarki">
+                <label class="podarok">
+                    <input type="checkbox" class="skryt">
+                    <div class="korobka">
+                        <div class="ikonka">🎁</div>
+                        <div class="podarok-num">Подарок 1</div>
+                    </div>
+                    <div class="otkrytka">Пусть исполнятся все самые смелые мечты!</div>
+                </label>
+
+                <label class="podarok">
+                    <input type="checkbox" class="skryt">
+                    <div class="korobka">
+                        <div class="ikonka">🎁</div>
+                        <div class="podarok-num">Подарок 2</div>
+                    </div>
+                    <div class="otkrytka">Крепкого здоровья и отличного настроения весь год!</div>
+                </label>
+
+                <label class="podarok">
+                    <input type="checkbox" class="skryt">
+                    <div class="korobka">
+                        <div class="ikonka">🎁</div>
+                        <div class="podarok-num">Подарок 3</div>
+                    </div>
+                    <div class="otkrytka">Больших успехов, вдохновения и верных друзей!</div>
+                </label>
+            </div>
+
+            <!-- Улучшенный чек-лист дел -->
+            <h2>Чек-лист дел</h2>
+            <div class="checklist-wrapper">
+                <!-- Шкала прогресса -->
+                <div class="progress-bar">
+                    <div class="progress-step p1"></div>
+                    <div class="progress-step p2"></div>
+                    <div class="progress-step p3"></div>
+                </div>
+
+                <div class="spisok">
+                    <label for="task1" class="punkt item1">
+                        <span class="custom-check"></span>
+                        <span class="punkt-text">Нарядить ёлку</span>
+                        <span class="task-badge">ГОТОВО</span>
+                    </label>
+                    <label for="task2" class="punkt item2">
+                        <span class="custom-check"></span>
+                        <span class="punkt-text">Купить мандарины</span>
+                        <span class="task-badge">ГОТОВО</span>
+                    </label>
+                    <label for="task3" class="punkt item3">
+                        <span class="custom-check"></span>
+                        <span class="punkt-text">Загадать желание под бой курантов</span>
+                        <span class="task-badge">ГОТОВО</span>
+                    </label>
+                </div>
+
+                <div class="all-done-banner">
+                    Все задачи выполнены! Запущен праздничный фейерверк!
+                </div>
+            </div>
+
+            <!-- Новогодняя музыка -->
+            <div class="music-box">
+                <span class="music-title">Frank Sinatra — Let It Snow!</span>
+                <audio controls loop>
+                    <source src="Frank Sinatra - Let It Snow, Let It Snow!.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает аудио.
+                </audio>
+            </div>
+
+            <div class="music-box">
+                <span class="music-title">Wham! - Last Christmas</span>
+                <audio controls loop>
+                    <source src="deti-online.com_-_last-christmas.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает аудио.
+                </audio>
+            </div>
+
+            <div class="music-box">
+                <span class="music-title">Jingle Bell Rock</span>
+                <audio controls loop>
+                    <source src="deti-online.com_-_jingle-bell-rock.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает аудио.
+                </audio>
+            </div>
+
+            <div class="music-box">
+                <span class="music-title">Christmas</span>
+                <audio controls loop>
+                    <source src="deti-online.com_-_all-i-want-for-christmas-is-you.mp3" type="audio/mpeg">
+                    Ваш браузер не поддерживает аудио.
+                </audio>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        var target = new Date(new Date().getFullYear() + 1, 0, 1).getTime();
+        var timer = document.getElementById('timer');
+
+        function show() {
+            var now = new Date().getTime();
+            var diff = target - now;
+
+            if (diff <= 0) {
+                timer.innerHTML = 'С Новым Годом!';
+                return;
+            }
+
+            var d = Math.floor(diff / 86400000);
+            var h = Math.floor(diff / 3600000) % 24;
+            var m = Math.floor(diff / 60000) % 60;
+            var s = Math.floor(diff / 1000) % 60;
+
+            if (h < 10) h = '0' + h;
+            if (m < 10) m = '0' + m;
+            if (s < 10) s = '0' + s;
+
+            timer.innerHTML =
+                '<div class="cifra">' + d + '<small>дней</small></div>' +
+                '<div class="cifra">' + h + '<small>часов</small></div>' +
+                '<div class="cifra">' + m + '<small>минут</small></div>' +
+                '<div class="cifra">' + s + '<small>секунд</small></div>';
+        }
+
+        show();
+        setInterval(show, 1000);
+    </script>
+
+</body>
+</html>
